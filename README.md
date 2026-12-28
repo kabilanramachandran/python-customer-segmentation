@@ -1,5 +1,7 @@
 # Customer Segmentation — RFM Analysis
 
+> Start with the visual, then dive into the method.
+
 ![Customer Segmentation — RFM Analysis dashboard](outputs/dashboard.png)
 
 > RFM segmentation of 489 customers: who your Champions are, how much revenue they drive, and who is slipping away.
